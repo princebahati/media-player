@@ -1,2 +1,2 @@
 # media-player
-its playing videos and audio
+its  about playing videos and audio
